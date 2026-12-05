@@ -4,6 +4,6 @@ export default {
   description: "Portfolio and blog of gyro-uyt: projects, Linux internals and NixOS.",
   author: "gyro-uyt",
   github: "https://github.com/gyro-uyt",
-  email: "you@example.com", // TODO: replace
+  email: "gyro.uyt@gmail.com",
   year: new Date().getFullYear(),
 };
