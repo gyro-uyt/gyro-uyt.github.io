@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: Not found
+permalink: /404.html
+---
+<section class="window hero">
+  <div class="titlebar"><span class="grip"></span><span class="name">terminal — error</span></div>
+  <div class="body">
+    <div class="screen">
+      <span class="dim">gyro@linux:~$</span> cd {{ page.url }}
+      <h1>404</h1>
+      <p>bash: no such file or directory.</p>
+    </div>
+    <div class="hero-actions"><a class="btn big" href="{{ '/' | url }}">cd ~</a></div>
+  </div>
+</section>

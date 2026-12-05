@@ -1,0 +1,39 @@
+---
+title: Post title goes here
+date: 2026-12-05
+section: linux          # linux or nixos (groups the sidebar)
+topics: [kernel]        # one or more topics
+summary: One or two lines shown on the home page and in link previews.
+---
+
+Intro paragraph with **bold**, [a link](https://example.com), `inline code`, and <kbd>Ctrl</kbd>+<kbd>C</kbd>.
+
+## Section heading
+
+Normal text. Lists:
+
+- one
+- two
+
+### Sub-heading
+
+```bash terminal
+# fence info = language, then caption (optional)
+echo "hello"
+```
+
+::: note
+Neutral callout. Other kinds: `nix` and `warn`.
+:::
+
+::: nix
+A NixOS aside inside a general Linux post.
+:::
+
+> A quote.
+
+| Component | Role |
+|-----------|------|
+| Kernel    | Hardware and processes |
+
+![Alt text](/images/your-image.png)

@@ -1,0 +1,9 @@
+<article class="post sunken">
+  <time datetime="{{ post.date | dateISO }}">{{ post.date | dateISO }}</time>
+  <h3><a href="{{ post.url | url }}">{{ post.data.title }}</a></h3>
+  <p>{{ post.data.summary }}</p>
+  <div class="meta">
+    {% for t in post.data.topics %}<a class="tag {{ t | slugify }}" href="{{ ('/blog/topics/' + (t | slugify) + '/') | url }}">{{ t }}</a>{% endfor %}
+    <span>{{ post.templateContent | readTime }} min read</span>
+  </div>
+</article>

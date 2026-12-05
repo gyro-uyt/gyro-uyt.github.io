@@ -1,0 +1,17 @@
+---
+layout: base.njk
+sidebar: true
+pagination:
+  data: collections.topicList
+  size: 1
+  alias: t
+permalink: "/blog/topics/{{ t.topic | slugify }}/"
+eleventyComputed:
+  title: "{{ t.topic }}"
+---
+<section class="window">
+  <div class="titlebar"><span class="grip"></span><span class="name">topic: {{ t.topic }}</span></div>
+  <div class="body posts">
+    {% for post in t.posts %}{% include "postcard.njk" %}{% endfor %}
+  </div>
+</section>

@@ -1,0 +1,5 @@
+<article class="proj sunken">
+  <h3>{% if p.url %}<a href="{{ p.url }}">{{ p.name }}</a>{% else %}{{ p.name }}{% endif %}</h3>
+  <p>{{ p.description }}</p>
+  <div class="meta">{% for t in p.tech %}<span class="tag">{{ t }}</span>{% endfor %}</div>
+</article>

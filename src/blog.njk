@@ -1,0 +1,13 @@
+---
+layout: base.njk
+title: Blog
+summary: Notes on Linux internals and NixOS.
+permalink: /blog/
+sidebar: true
+---
+<section class="window">
+  <div class="titlebar"><span class="grip"></span><span class="name">All posts</span></div>
+  <div class="body posts">
+    {% for post in collections.post | reverse %}{% include "postcard.njk" %}{% endfor %}
+  </div>
+</section>

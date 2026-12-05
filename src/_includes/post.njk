@@ -1,0 +1,25 @@
+---
+layout: base.njk
+---
+<article class="window article">
+  <div class="titlebar"><span class="grip"></span><span class="name">{{ page.fileSlug }}.md</span></div>
+  <div class="body">
+    <header class="article-head">
+      <h2>{{ title }}</h2>
+      <div class="meta">
+        <time datetime="{{ page.date | dateISO }}">{{ page.date | dateISO }}</time>
+        <span>{{ content | readTime }} min read</span>
+        {% for t in topics %}<a class="tag {{ t | slugify }}" href="{{ ('/blog/topics/' + (t | slugify) + '/') | url }}">{{ t }}</a>{% endfor %}
+      </div>
+    </header>
+    <div class="prose">
+      {{ content | safe }}
+    </div>
+    {% set prev = collections.post | getPreviousCollectionItem %}
+    {% set next = collections.post | getNextCollectionItem %}
+    <nav class="pager" aria-label="Post navigation">
+      {% if prev %}<a class="btn" href="{{ prev.url | url }}">&lt; Previous post</a>{% else %}<a class="btn" href="{{ '/blog/' | url }}">&lt; All posts</a>{% endif %}
+      {% if next %}<a class="btn" href="{{ next.url | url }}">Next post &gt;</a>{% else %}<a class="btn" href="{{ '/blog/' | url }}">All posts &gt;</a>{% endif %}
+    </nav>
+  </div>
+</article>

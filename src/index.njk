@@ -1,0 +1,37 @@
+---
+layout: base.njk
+---
+<section class="window hero">
+  <div class="titlebar"><span class="grip"></span><span class="name">terminal — ~</span></div>
+  <div class="body">
+    <div class="screen">
+      <span class="dim">gyro@linux:~$</span> whoami
+      <h1>Hi, I'm<br>{{ site.name }}.</h1>
+      <p>Placeholder intro: one or two sentences about what you do, what you're into, and what visitors will find here. Linux, NixOS, and things I build.</p>
+      <p class="dim"><span>gyro@linux:~$</span> <span class="cursor"></span></p>
+    </div>
+    <div class="hero-actions">
+      <a class="btn big" href="{{ '/projects/' | url }}">See projects</a>
+      <a class="btn big" href="{{ '/blog/' | url }}">Read the blog</a>
+      <a class="btn big" href="{{ site.github }}">GitHub</a>
+    </div>
+  </div>
+</section>
+
+<section class="window">
+  <div class="titlebar"><span class="grip"></span><span class="name">Featured projects</span></div>
+  <div class="body">
+    <div class="projgrid">
+      {% for p in projects %}{% if loop.index <= 3 %}{% include "projectcard.njk" %}{% endif %}{% endfor %}
+    </div>
+    <p class="more"><a href="{{ '/projects/' | url }}">All projects &gt;</a></p>
+  </div>
+</section>
+
+<section class="window">
+  <div class="titlebar"><span class="grip"></span><span class="name">Latest posts</span></div>
+  <div class="body posts">
+    {% for post in collections.post | reverse %}{% if loop.index <= 3 %}{% include "postcard.njk" %}{% endif %}{% endfor %}
+    <p class="more"><a href="{{ '/blog/' | url }}">All posts &gt;</a></p>
+  </div>
+</section>

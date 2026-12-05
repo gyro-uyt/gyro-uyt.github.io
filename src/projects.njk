@@ -1,0 +1,15 @@
+---
+layout: base.njk
+title: Projects
+summary: Things I've built.
+permalink: /projects/
+---
+<section class="window">
+  <div class="titlebar"><span class="grip"></span><span class="name">~/projects</span></div>
+  <div class="body">
+    <div class="projgrid">
+      {% for p in projects %}{% include "projectcard.njk" %}{% endfor %}
+    </div>
+    <p class="more">Edit these in <code>src/_data/projects.json</code>.</p>
+  </div>
+</section>

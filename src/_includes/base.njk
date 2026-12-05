@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} — {{ site.name }}{% else %}{{ site.title }}{% endif %}</title>
+<meta name="description" content="{{ summary or site.description }}">
+<meta property="og:title" content="{{ title or site.title }}">
+<meta property="og:description" content="{{ summary or site.description }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,600;1,400&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+</head>
+<body>
+
+<header class="panel">
+  <a class="brand" href="{{ '/' | url }}"><span>~/</span>{{ site.name }}</a>
+  <nav aria-label="Main">
+    <a class="btn" href="{{ '/' | url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
+    <a class="btn" href="{{ '/projects/' | url }}"{% if page.url == '/projects/' %} aria-current="page"{% endif %}>Projects</a>
+    <a class="btn" href="{{ '/blog/' | url }}"{% if page.url.startsWith('/blog/') %} aria-current="page"{% endif %}>Blog</a>
+    <a class="btn" href="{{ '/about/' | url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+  </nav>
+</header>
+
+<div class="wrap{% if not sidebar %} solo{% endif %}" id="top">
+  <main class="stack">
+    {{ content | safe }}
+  </main>
+  {% if sidebar %}{% include "sidebar.njk" %}{% endif %}
+</div>
+
+<footer>
+  <span>&copy; {{ site.year }} {{ site.author }}</span>
+  <span><a href="{{ site.github }}">GitHub</a> · Built with Eleventy, plain HTML &amp; CSS</span>
+</footer>
+
+</body>
+</html>

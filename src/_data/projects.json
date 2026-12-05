@@ -1,0 +1,5 @@
+[
+  { "name": "Project one", "description": "One or two lines about what it does and why you built it.", "url": "https://github.com/gyro-uyt", "tech": ["Linux", "Shell"] },
+  { "name": "Project two", "description": "One or two lines about what it does and why you built it.", "url": "https://github.com/gyro-uyt", "tech": ["NixOS", "Nix"] },
+  { "name": "Project three", "description": "One or two lines about what it does and why you built it.", "url": "https://github.com/gyro-uyt", "tech": ["Python"] }
+]
