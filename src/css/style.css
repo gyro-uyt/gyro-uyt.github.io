@@ -130,6 +130,15 @@ tbody tr:nth-child(even){background:var(--win-in)}
 
 .pager{display:flex;justify-content:space-between;gap:12px;margin-top:28px;padding-top:16px;border-top:2px dashed var(--hi);flex-wrap:wrap}
 
+/* ============ REFERENCES ============ */
+.refs{margin-top:32px;padding:12px 16px;max-width:70ch;border:2px solid;border-color:var(--lo) var(--hi) var(--hi) var(--lo);background:var(--win-in)}
+.refs h3{font:26px/1.1 var(--font-head);font-weight:400;color:var(--nix);margin-bottom:8px}
+.refs h3::before{content:"# ";color:var(--dim)}
+.refs ol{padding-left:1.6em;font-size:13.5px}
+.refs li{margin:.3em 0;scroll-margin-top:70px}
+.refs li::marker{color:var(--amber)}
+.refs .dim{color:var(--dim)}
+
 /* ============ FOOTER ============ */
 footer{border-top:2px solid var(--lo);box-shadow:0 2px 0 var(--hi) inset;background:var(--win);padding:10px 16px;font-size:12px;color:var(--dim);
   display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
